@@ -1,0 +1,13 @@
+﻿@model WeatherViewModel
+
+<div class="text-center">
+    <h2>Weather in @Model.SpecificResults.name</h2>
+    <p>Temperature: @Model.SpecificResults.main.tempInCelsius °C</p>
+    <p>Feels Like: @Model.SpecificResults.main.feelsInCelsius °C</p>
+    <p>Humidity: @Model.SpecificResults.main.Humidity%</p>
+
+    <form method="post" asp-action="UpdateLocation" class="mt-3">
+        <input name="newLocation" class="form-control mb-2" placeholder="Enter new location" />
+        <button type="submit" class="btn btn-success">Update Location</button>
+    </form>
+</div>
